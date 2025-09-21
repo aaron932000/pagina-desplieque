@@ -1,0 +1,29 @@
+/* Esto es lo que necesitas para centrar la imagen */
+.img-01 {
+    display: block; /* La convierte en un elemento de bloque para que margin auto funcione */
+    margin: 0 auto; /* Centra el elemento horizontalmente */
+    max-width: 100%; /* Opcional: asegura que la imagen no se desborde en pantallas pequeñas */
+    height: auto;   /* Opcional: mantiene la proporción de la imagen */
+}
+
+/* Opcional: Para centrar el texto también */
+body {
+    text-align: center; /* Centra el texto del h2 */
+}
+
+/* Estilos básicos para el body, puedes tener otros */
+body {
+    font-family: sans-serif;
+    color: #333;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+h2 {
+    margin-bottom: 20px; /* Un poco de espacio debajo del título */
+}
+
+.contenedor {
+    /* Si el contenedor tuviera contenido, podrías centrarlo con flexbox o text-align */
+    margin-top: 30px; /* Espacio encima del contenedor */
+}

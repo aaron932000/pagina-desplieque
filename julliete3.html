@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imagen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <audio src="sound/Dont you remember-Adele.mp3" autoplay></audio>
+    <h2> Finalmente unos lindos girasoles en Roma -
+         Para la mas inteligente que conoci
+    </h2>
+    <img src="julliete3.png" class="img-01" alt="">
+
+    <div class="contenedor">
+        
+    </div>
+    <script>
+        // Obtenemos el elemento de audio por su ID
+        var audio = document.getElementById("myAudio");
+
+        // Especifica el segundo en el que quieres que empiece
+        var segundoDeInicio = 15; // Por ejemplo, para que empiece en el segundo 30
+
+        // Cuando el audio esté listo para reproducirse (cuando se haya cargado lo suficiente)
+        audio.onloadedmetadata = function() {
+            audio.currentTime = segundoDeInicio; // Establecemos el tiempo actual de reproducción
+            audio.play(); // Aseguramos que empiece a reproducirse (si no tiene autoplay o si quieres forzarlo)
+        };
+
+        // Si autoplay ya está presente y quieres asegurarte de que salte al segundo sin esperar onloadedmetadata,
+        // puedes usar también el evento 'canplaythrough' o simplemente ejecutar el código directamente.
+        // Sin embargo, 'onloadedmetadata' es más seguro para asegurar que el audio ya tiene sus propiedades cargadas.
+        // Si el archivo es grande o la conexión lenta, podría haber un pequeño retraso antes de saltar.
+    </script>
+
+
+</body>
+</html>
